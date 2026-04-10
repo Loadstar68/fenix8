@@ -5,7 +5,7 @@ Garmin Fenix 8 價格概要 (2026年4月資料)
 Fenix 8 AMOLED (高解析度螢幕)
 43mm: NT$35,990
 47mm: NT$35,990
-51mm: NT$38,990
+51mm: NT$38,880
 Fenix 8 Solar (太陽能充電版)
 47mm: NT$35,990
 51mm: NT$38,990
